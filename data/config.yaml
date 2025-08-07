@@ -1,0 +1,13 @@
+K:
+  - [508.6238193870053, 0, 957.0501017982911]
+  - [0, 508.226428850607, 530.9546742265022]
+  - [0, 0, 1]
+D:
+  [
+    0.1425970562399892,
+    -0.04631113663430563,
+    0.005063431100804316,
+    -0.0003388559210001518,
+  ]
+superpoint_weight_path: /home/frank/data/github/calib_lidar2cam/weights/superpoint_model.pt
+superglue_weight_path: /home/frank/data/github/calib_lidar2cam/weights/superglue_model.pt
